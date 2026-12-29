@@ -18,7 +18,7 @@
 | 第13组 | FreeGAD：金融异常检测改进 | [PPT](./FreeGAD-%E7%AC%AC13%E7%BB%84.pptx) | [PDF](./FreeGAD-%E7%AC%AC13%E7%BB%84.pdf) | — |
 | 第16组 | TrustCredit | [PPT](./TrustCredit_%E7%AC%AC16%E7%BB%84.pptx) | — | — |
 | 第17组 | FinQA：一次额外检索能否修复财报问答？ | [PPT](./FinQA_%E7%AC%AC17%E7%BB%84.pptx) | [PDF](./FinQA_%E7%AC%AC17%E7%BB%84.pdf) | — |
-| 第19组 | LifeWealthSimulator-Variations | [PPT](./LifeWealthSimulator-Variations_Group19.pptx) | [PDF](./LifeWealthSimulator-Variations_Group19.pdf) | — |
+| 第19组 | LifeWealthSimulator-Variations：个人全生命周期财务规划沙盘 | [PPT](./LifeWealthSimulator-Variations_Group19.pptx) | [演示 PDF](./LifeWealthSimulator-Variations_Group19.pdf) · [论文报告](./LifeWealthSimulator-Variations_Group19_Report.pdf) | [体验版](https://github.com/ccclemenfff/lifewealth-simulator) · [实验代码](https://github.com/ZitangGou/lifewealth-simulator-experiments) |
 | 第21组 | FinSense-Vol：金融新闻能否改善未来五个交易日的波动率预测？ | [PPT](./FinSense-Vol_Group21.pptx) | [演示 PDF](./FinSense-Vol_Group21.pdf) · [NeurIPS 报告](./FinSense-Vol_Group21_NeurIPS_Report.pdf) · [扩展报告](./FinSense-Vol_Group21_Academic_Report.pdf) | [GitHub](https://github.com/systemSpiderm/FinSense) |
 | AML Investigator 小组 | 可验证的反洗钱调查助手：训练小型语言模型引用证据 | [PPT](./Verifiable-AML-Investigator_Team-AML-Investigator.pptx) | [报告](./Verifiable-AML-Investigator_Team-AML-Investigator-Report.pdf) · [模拟 SAR](./Verifiable-AML-Investigator_Team-AML-Investigator-Simulated-SAR.pdf) | [GitHub](https://github.com/AymanAsaad27/aml-investigator) |
 
