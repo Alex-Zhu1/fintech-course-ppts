@@ -20,7 +20,7 @@
 | 第17组 | FinQA：一次额外检索能否修复财报问答？ | [PPT](./FinQA_%E7%AC%AC17%E7%BB%84.pptx) | [PDF](./FinQA_%E7%AC%AC17%E7%BB%84.pdf) | — |
 | 第19组 | LifeWealthSimulator-Variations | [PPT](./LifeWealthSimulator-Variations_Group19.pptx) | [PDF](./LifeWealthSimulator-Variations_Group19.pdf) | — |
 | 第21组 | FinSense-Vol：金融新闻能否改善未来五个交易日的波动率预测？ | [PPT](./FinSense-Vol_Group21.pptx) | [演示 PDF](./FinSense-Vol_Group21.pdf) · [NeurIPS 报告](./FinSense-Vol_Group21_NeurIPS_Report.pdf) · [扩展报告](./FinSense-Vol_Group21_Academic_Report.pdf) | [GitHub](https://github.com/systemSpiderm/FinSense) |
-| AML Investigator 小组 | 可验证的反洗钱调查助手：训练小型语言模型引用证据 | [PPT](./Verifiable-AML-Investigator_Team-AML-Investigator.pptx) | [报告](./Verifiable-AML-Investigator_Team-AML-Investigator-Report.pdf) · [模拟 SAR](./Verifiable-AML-Investigator_Team-AML-Investigator-Simulated-SAR.pdf) | [GitHub](https://github.com/AymanAsaad27/aml-investigator) |
+| AML Investigator 小组 | 可验证的反洗钱调查助手：训练小型语言模型引用证据 | [PPT](./Verifiable-AML-Investigator_Team-AML-Investigator.pptx) | [报告](./Verifiable-AML-Investigator_Team-AML-Investigator-Report.pdf) · [模拟 SAR](./Verifiable-AML-Investigator_Team-AML-Investigator-Simulated-SAR.pdf) | [GitHub](https://github.com/AymanAsaad27/aml-investigator) · [源代码 ZIP](./Verifiable-AML-Investigator_Team-AML-Investigator-Source.zip) · [演示视频](./Verifiable-AML-Investigator_Team-AML-Investigator-Demo.mp4) |
 
 ## 提交项目
 

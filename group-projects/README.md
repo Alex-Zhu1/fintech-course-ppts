@@ -20,7 +20,7 @@ Browse the slides and any PDFs or GitHub repositories shared by each group.
 | Group 17 | FinQA: Can One Extra Search Repair Financial Report Question Answering? | [PPT](./FinQA_%E7%AC%AC17%E7%BB%84.pptx) | [PDF](./FinQA_%E7%AC%AC17%E7%BB%84.pdf) | — |
 | Group 19 | LifeWealthSimulator-Variations | [PPT](./LifeWealthSimulator-Variations_Group19.pptx) | [PDF](./LifeWealthSimulator-Variations_Group19.pdf) | — |
 | Group 21 | FinSense-Vol: Can Financial News Improve Five-Session Volatility Forecasts? | [PPT](./FinSense-Vol_Group21.pptx) | [Slides PDF](./FinSense-Vol_Group21.pdf) · [NeurIPS report](./FinSense-Vol_Group21_NeurIPS_Report.pdf) · [Extended report](./FinSense-Vol_Group21_Academic_Report.pdf) | [GitHub](https://github.com/systemSpiderm/FinSense) |
-| Team AML Investigator | Verifiable AML Investigator: Training a Small LLM to Cite Its Evidence | [PPT](./Verifiable-AML-Investigator_Team-AML-Investigator.pptx) | [Report](./Verifiable-AML-Investigator_Team-AML-Investigator-Report.pdf) · [Simulated SAR](./Verifiable-AML-Investigator_Team-AML-Investigator-Simulated-SAR.pdf) | [GitHub](https://github.com/AymanAsaad27/aml-investigator) |
+| Team AML Investigator | Verifiable AML Investigator: Training a Small LLM to Cite Its Evidence | [PPT](./Verifiable-AML-Investigator_Team-AML-Investigator.pptx) | [Report](./Verifiable-AML-Investigator_Team-AML-Investigator-Report.pdf) · [Simulated SAR](./Verifiable-AML-Investigator_Team-AML-Investigator-Simulated-SAR.pdf) | [GitHub](https://github.com/AymanAsaad27/aml-investigator) · [Source ZIP](./Verifiable-AML-Investigator_Team-AML-Investigator-Source.zip) · [Demo video](./Verifiable-AML-Investigator_Team-AML-Investigator-Demo.mp4) |
 
 ## Submit a project
 
